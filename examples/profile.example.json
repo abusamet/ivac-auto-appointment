@@ -1,0 +1,103 @@
+{
+  "applicant": {
+    "citizenship_national_id": "0000000000",
+    "country_of_birth": "Bangladesh",
+    "date_of_birth": "1990-01-15",
+    "education": "Graduate",
+    "gender": "Male",
+    "given_name": "Example",
+    "marital_status": "Single",
+    "nationality": "Bangladeshi",
+    "place_of_birth": "Dhaka",
+    "religion": "Example",
+    "surname": "Applicant",
+    "visible_marks": "None"
+  },
+  "appointment": {
+    "application_id": "BGD0000000000",
+    "appointment_date_preference": "",
+    "centre_preferences": [
+      "Dhaka (Jamuna Future Park)",
+      "Khulna"
+    ],
+    "earliest_date": "2027-01-05",
+    "ivac_centre": "Dhaka",
+    "latest_date": "2027-01-20",
+    "payment_method": "bKash",
+    "payment_status": "",
+    "registration_date": "2026-12-10",
+    "temporary_application_id": ""
+  },
+  "contact": {
+    "email": "applicant@example.com",
+    "mobile": "01700000000",
+    "permanent_address": "House 1, Road 1, Example Area, Dhaka",
+    "phone": "01700000000",
+    "present_address": "House 1, Road 1, Example Area, Dhaka"
+  },
+  "family": {
+    "father_name": "Example Father",
+    "father_nationality": "Bangladeshi",
+    "father_place_of_birth": "Dhaka",
+    "grandparents_pakistan_national": false,
+    "mother_name": "Example Mother",
+    "mother_nationality": "Bangladeshi",
+    "mother_place_of_birth": "Dhaka",
+    "spouse_name": "",
+    "spouse_nationality": "",
+    "spouse_place_of_birth": ""
+  },
+  "passport": {
+    "expiry_date": "2032-01-09",
+    "issue_date": "2022-01-10",
+    "other_passport_held": false,
+    "passport_no": "A00000000",
+    "place_of_issue": "Dhaka"
+  },
+  "previous_visits": {
+    "cities": "",
+    "countries_visited_10y": "",
+    "previous_visa_issue_date": "",
+    "previous_visa_issue_place": "",
+    "previous_visa_number": "",
+    "previous_visa_type": "",
+    "refused_before": false,
+    "visited_india": false
+  },
+  "profession": {
+    "armed_forces": false,
+    "designation": "Executive",
+    "employer_address": "Example Road, Dhaka",
+    "employer_name": "Example Company Ltd",
+    "employer_phone": "01700000000",
+    "occupation": "Service"
+  },
+  "references": {
+    "bangladesh_reference": {
+      "address": "Example Area, Dhaka",
+      "name": "Example Reference",
+      "phone": "01700000000"
+    },
+    "india_reference": {
+      "address": "Example Street, Kolkata",
+      "name": "Example Hotel",
+      "phone": "0000000000"
+    }
+  },
+  "stay": {
+    "hotel_address": "Example Street, Kolkata",
+    "hotel_name": "Example Hotel",
+    "hotel_phone": "0000000000",
+    "state": "West Bengal"
+  },
+  "visa": {
+    "entries": "multiple",
+    "expected_journey_date": "2027-02-01",
+    "period_months": 12,
+    "places_to_visit": "Kolkata",
+    "port_of_arrival": "Kolkata",
+    "port_of_exit": "Kolkata",
+    "purpose": "Tourism",
+    "visa_type": "tourist"
+  }
+}
