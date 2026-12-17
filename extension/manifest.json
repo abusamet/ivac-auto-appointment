@@ -1,0 +1,32 @@
+{
+  "manifest_version": 3,
+  "name": "IVAC Autofill Assistant",
+  "version": "0.1.0",
+  "description": "Human-in-the-loop autofill + Session Guard for the Indian visa registration and IVAC appointment forms. Fills visible fields from your own profile, warns before refresh/duplicate tabs, autosaves non-sensitive entries locally, and never submits anything.",
+  "permissions": [
+    "storage",
+    "activeTab",
+    "alarms",
+    "tabs"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "IVAC Autofill Assistant"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://indianvisa-bangladesh.nic.in/*",
+        "https://appointment.ivacbd.com/*"
+      ],
+      "js": [
+        "content.js",
+        "session-guard.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "background": {
+    "service_worker": "background.js"
+  }
+}
