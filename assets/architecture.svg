@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-label="Architecture">
+  <rect width="1200" height="420" fill="#0b1f3a"/>
+  <defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0 L9 3 L0 6 Z" fill="#d4af37"/></marker></defs>
+  <g font-family="sans-serif" font-size="21" fill="#f5f1e6" text-anchor="middle">
+    <rect x="40" y="60" width="210" height="90" rx="14" fill="#12294d" stroke="#d4af37"/>
+    <text x="145" y="98">Local profile</text><text x="145" y="128" font-size="17" fill="#c9d4e8">profile.json (git-ignored)</text>
+    <rect x="330" y="60" width="210" height="90" rx="14" fill="#12294d" stroke="#d4af37"/>
+    <text x="435" y="98">Validate + plan</text><text x="435" y="128" font-size="17" fill="#c9d4e8">both form targets</text>
+    <rect x="620" y="60" width="240" height="90" rx="14" fill="#12294d" stroke="#d4af37"/>
+    <text x="740" y="92">Step 1: visa registration</text><text x="740" y="122" font-size="17" fill="#c9d4e8">human CAPTCHA + submit</text>
+    <rect x="620" y="240" width="240" height="90" rx="14" fill="#12294d" stroke="#d4af37"/>
+    <text x="740" y="272">Step 2: IVAC appointment</text><text x="740" y="302" font-size="17" fill="#c9d4e8">15-min session, human pays</text>
+    <rect x="330" y="240" width="210" height="90" rx="14" fill="#12294d" stroke="#d4af37"/>
+    <text x="435" y="278">Prep + runbook</text><text x="435" y="308" font-size="17" fill="#c9d4e8">family queue, dashboard</text>
+    <rect x="40" y="240" width="210" height="90" rx="14" fill="#12294d" stroke="#d4af37"/>
+    <text x="145" y="278">Slot watcher</text><text x="145" y="308" font-size="17" fill="#c9d4e8">≥60s polite polling</text>
+    <rect x="930" y="150" width="220" height="90" rx="14" fill="#12294d" stroke="#d4af37"/>
+    <text x="1040" y="188">Invoice + documents</text><text x="1040" y="218" font-size="17" fill="#c9d4e8">checklist, submit at IVAC</text>
+  </g>
+  <g stroke="#d4af37" stroke-width="3" fill="none">
+    <path d="M250 105 H322" marker-end="url(#a)"/>
+    <path d="M540 105 H612" marker-end="url(#a)"/>
+    <path d="M740 150 V232" marker-end="url(#a)"/>
+    <path d="M620 285 H548" marker-end="url(#a)"/>
+    <path d="M330 285 H258" marker-end="url(#a)"/>
+    <path d="M860 285 H950 V248" marker-end="url(#a)"/>
+  </g>
+</svg>
