@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+dist/
+build/
+*.egg-info/
+# Personal data — never commit a filled profile or watch state
+profile.json
+*.local.json
+.ivac-watch-state.json
+.env
+queue.json
+dashboard.html
+*.ics
+ivac-backup*.json
+*backup*.json

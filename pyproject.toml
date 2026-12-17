@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ivac-auto-appointment"
+version = "0.1.0"
+description = "Human-in-the-loop assistant for Indian visa registration and IVAC Bangladesh appointment preparation"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Abu Samet Ibna Haque" }]
+keywords = ["ivac", "indian-visa", "bangladesh", "appointment", "automation", "human-in-the-loop"]
+dependencies = []
+
+[project.optional-dependencies]
+browser = ["playwright>=1.40"]
+photo = ["Pillow>=10.0"]
+
+[project.scripts]
+ivac-auto-appointment = "ivac_auto_appointment.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
